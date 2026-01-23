@@ -1,6 +1,6 @@
-num1 = int(input("Enter number1: "))
-num2 = int(input("Enter number2: "))
+num1 = 30
+num2 = 20
 
-sum = num1+num2
+sub = num1 - num2
 
-print("Sum is: ", sum)
+print("Sum is: ", sub)
